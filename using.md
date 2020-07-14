@@ -38,7 +38,9 @@
   When you click on the button, a new browser tab should open up, showing
   the desktop manager for this X Window session.
 
-  [[using_images/x-window-session.svg]]
+  [[using_images/x-window-session.svg]] \
+  &nbsp;
+  
 
 * Which is mostly black. The desktop manager being used is
   [OpenBox][openbox], which starts off with a rather minimal desktop.
