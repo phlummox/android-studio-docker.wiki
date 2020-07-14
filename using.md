@@ -8,7 +8,7 @@
 
   May take a few minutes, if it hasn't been recently built prior.
 
-* Eventually it should build, and you see something like this:
+* Eventually it should build, and you should see something like this:
 
-
+  [[using_images/running-gitpod.svg]]
 
