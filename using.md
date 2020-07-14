@@ -8,5 +8,7 @@
 
   May take a few minutes, if it hasn't been recently built prior.
 
+* Eventually it should build, and you see something like this:
+
 
 
