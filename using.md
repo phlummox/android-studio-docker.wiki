@@ -35,7 +35,7 @@
   the desktop manager for this X Window session.
 
 * Which is mostly black. The desktop manager being used is
-  [OpenBox][openbox], which starts of with a fairly minimal desktop.
+  [OpenBox][openbox], which starts off with a rather minimal desktop.
 
   But if you right-click, you should see a context menu with a
   "Terminal emulator" menu item -- click it to bring up an xterm
@@ -43,10 +43,28 @@
 
   [openbox]: http://openbox.org/wiki/Main_Page 
 
-* In the terminal window, type "`android_studio`" and hit return,
+* In the terminal window, type `android_studio` and hit return,
   and Android Studio should start.
 
   <img src="using_images/studio-starting.png" width="60%" style="display: block; margin-left: auto; margin-right: auto;"> 
 
+* From here, you can select "Start a new Android Studio Project", and,
+  after a couple of configuration screens, your new project will be open
+  in Android Studio.
 
+  <img src="using_images/studio-running.png" width="80%" style="display: block; margin-left: auto; margin-right: auto;"> 
+
+* Note that you can't emulate an Android device - from within a Docker
+  container, that requires privileged access to the host's resources,
+  which we don't have - but you can build projects, export them as .zip
+  files, and so on. 
+
+* Gitpod will eventually delete your workspace (including any
+  Android Studio plugins you've installed/updated, Android SDKs
+  you've installed, etc.)
+
+  If you want to persist this information somewhere, you'll need to
+  save the files sitting under `/home/gitpod/.android`,
+  `/home/gitpod/Android`, and `/home/gitpod/.AndroidStudio4.0`. 
+  (In toto, usually around a GB or so.)
 
