@@ -2,11 +2,13 @@
 
 * Go to <https://gitpod.io/#https://github.com/phlummox/android-studio-docker>
 
-  You should see it building the Docker container it needs to run:
+  You should see Gitpod building the Docker image it needs in order
+  to run Android Studio:
 
   [[using_images/building-workspace-image.png]]
 
-  May take a few minutes, if it hasn't been recently built prior.
+  May take a few minutes, if it hasn't been recently built prior.\
+  &nbsp;\
 
 * Eventually it should build, and you should see something like this:
 
@@ -34,7 +36,9 @@
   When you click on the button, a new browser tab should open up, showing
   the desktop manager for this X Window session.
 
-* Which is mostly black. The desktop manager being used is
+* [[using_images/x-window-session.svg]]
+
+  Which is mostly black. The desktop manager being used is
   [OpenBox][openbox], which starts off with a rather minimal desktop.
 
   But if you right-click, you should see a context menu with a
