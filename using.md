@@ -8,7 +8,7 @@
   [[using_images/building-workspace-image.png]]
 
   May take a few minutes, if it hasn't been recently built prior.\
-  &nbsp;\
+  &nbsp; \
 
 * Eventually it should build, and you should see something like this:
 
