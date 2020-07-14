@@ -16,7 +16,8 @@
 
   This is Gitpod running [Theia][theia], a cloud-based IDE which borrows
   its design heavily from Microsoft's VS Code (and in fact, can even run VS Code
-  extensions).
+  extensions).\
+  &nbsp;
 
   [theia]: https://theia-ide.org/
 
