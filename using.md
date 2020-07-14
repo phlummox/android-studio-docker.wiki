@@ -64,7 +64,7 @@
   in Android Studio.\
   &nbsp;
 
-  <img src="using_images/studio-running.png" width="80%" style="display: block; margin-left: auto; margin-right: auto;"> \
+  <img src="using_images/studio-running.png"> \
   &nbsp;
 
 * Note that you can't emulate an Android device - from within a Docker
