@@ -53,15 +53,19 @@
   [openbox]: http://openbox.org/wiki/Main_Page 
 
 * In the terminal window, type `android_studio` and hit return,
-  and Android Studio should start.
+  and Android Studio should start. \
+  &nbsp;
 
-  <img src="using_images/studio-starting.png" width="60%" style="display: block; margin-left: auto; margin-right: auto;"> 
+  <img src="using_images/studio-starting.png" width="60%" style="display: block; margin-left: auto; margin-right: auto;"> \
+  &nbsp;
 
 * From here, you can select "Start a new Android Studio Project", and,
   after a couple of configuration screens, your new project will be open
-  in Android Studio.
+  in Android Studio.\
+  &nbsp;
 
-  <img src="using_images/studio-running.png" width="80%" style="display: block; margin-left: auto; margin-right: auto;"> 
+  <img src="using_images/studio-running.png" width="80%" style="display: block; margin-left: auto; margin-right: auto;"> \
+  &nbsp;
 
 * Note that you can't emulate an Android device - from within a Docker
   container, that requires privileged access to the host's resources,
