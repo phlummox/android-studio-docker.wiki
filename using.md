@@ -12,7 +12,7 @@
 
   [[using_images/running-gitpod.svg]]
 
-  This is Gitpod running [Theia][theia], a cloude-based IDE which borrows
+  This is Gitpod running [Theia][theia], a cloud-based IDE which borrows
   its design heavily from Microsoft's VS Code (and in fact, can even run VS Code
   extensions).
 
@@ -20,7 +20,7 @@
 
 * We won't be using it. (Though some of the menus are worth
   investigating -- they let you do things like, e.g., download files from
-  the IDEA workspace to your computer.)
+  the IDE workspace to your computer.)
 
 * Instead, go to the pop up message that says "A service is available
   on port 6080", in the lower right corner, and click on "Open Browser".
@@ -48,7 +48,7 @@
 
   [[using_images/studio-starting.png]]
 
-
+  <img src="using_images/studio-starting.png" width="30%"> 
 
 
 
