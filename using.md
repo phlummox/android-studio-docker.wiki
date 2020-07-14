@@ -46,8 +46,7 @@
 * In the terminal window, type "`android_studio`" and hit return,
   and Android Studio should start.
 
-  <img src="using_images/studio-starting.png" width="60%"
-    style="display: block; margin-left: auto; margin-right: auto;"> 
+  <img src="using_images/studio-starting.png" width="60%" style="display: block; margin-left: auto; margin-right: auto;"> 
 
 
 
