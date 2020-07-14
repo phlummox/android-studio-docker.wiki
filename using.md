@@ -23,7 +23,8 @@
 
 * We won't be using it. (Though some of the menus are worth
   investigating -- they let you do things like, e.g., download files from
-  the IDE workspace to your computer.)
+  the IDE workspace to your computer.)\
+  &nbsp;
 
 * Instead, go to the pop up message that says "A service is available
   on port 6080", in the lower right corner, and click on "Open Browser".
@@ -37,14 +38,15 @@
   When you click on the button, a new browser tab should open up, showing
   the desktop manager for this X Window session.
 
-* [[using_images/x-window-session.svg]]
+  [[using_images/x-window-session.svg]]
 
-  Which is mostly black. The desktop manager being used is
+* Which is mostly black. The desktop manager being used is
   [OpenBox][openbox], which starts off with a rather minimal desktop.
 
   But if you right-click, you should see a context menu with a
   "Terminal emulator" menu item -- click it to bring up an xterm
-  window.
+  window.\
+  &nbsp;
 
   [openbox]: http://openbox.org/wiki/Main_Page 
 
